@@ -2,12 +2,13 @@
    Estrategia: caché primero (abre al toque), actualiza en segundo
    plano. La próxima vez que se abra ya está la versión nueva. */
 
-var CACHE = 'dpec-foto-medidor-v76';
+var CACHE = 'dpec-foto-medidor-v78';
 var ARCHIVOS = [
   './dpec_foto_medidor.html',
   './manifest.json',
   './icon-192.png',
-  './icon-512.png'
+  './icon-512.png',
+  './icon-maskable-512.png'
 ];
 
 self.addEventListener('install', function(e){
